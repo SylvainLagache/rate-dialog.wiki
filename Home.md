@@ -23,7 +23,7 @@ Add in your activity
                 .setEmailObject("Suggestion"); //Your suggestion email object
 
     if (savedInstanceState == null || !savedInstanceState.getBoolean(ARG_ALREADY_STARTED)) {
-            AppRate.showDialogIfNeeded(this);
+            AppRate.showDialogIfNeeded(this);//Default
             //or
             AppRate.showDialogIfNeeded(this,
                     "Rate this app", //Dialog title
